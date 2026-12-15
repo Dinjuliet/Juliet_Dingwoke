@@ -1,4 +1,4 @@
-# Juliet_Dingwoke-portfolio
+# Juliet_Dingwoke
 
 Welcome to my personal portfolio!
 

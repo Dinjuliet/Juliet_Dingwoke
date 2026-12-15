@@ -27,9 +27,9 @@ This website showcases my projects, skills, and ongoing learning journey.
 
 ## Connect With Me
 
-- LinkedIn: [Add your LinkedIn URL]
-- Upwork: [Add your Upwork URL]
-- Email: [Add your professional email]
+- LinkedIn: [www.linkedin.com/in/juliet-obianuju-dingwoke]
+- Upwork: [https://www.upwork.com/freelancers/~01796cd42369ac65a3?mp_source=share]
+- Email: [dinjulieto@gmail.com]
 
 ---
 

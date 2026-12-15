@@ -1,2 +1,36 @@
 # Juliet_Dingwoke-portfolio
-Personal portfolio showcasing my work in AI Automation, Workflow Design, Data Analytics, and Integration Solutions. Featuring projects, skills, and practical solutions built to streamline business processes.
+
+Welcome to my personal portfolio!
+
+I'm an AI Workflow and Integration Specialist with an interest in building practical automation solutions that help businesses streamline operations, reduce repetitive tasks, and improve efficiency.
+
+## What You'll Find Here
+
+- **AI Automation:** Practical automation projects and workflow integrations.
+- **Workflow Design:** Systems designed to improve business processes.
+- **Data Analytics:** Data analysis, visualization, and dashboard projects.
+
+## Tools & Technologies
+
+- Make
+- Zapier
+- n8n
+- Airtable
+- GoHighLevel
+- Excel
+- Power BI
+- SQL
+
+## Portfolio
+
+This website showcases my projects, skills, and ongoing learning journey.
+
+## Connect With Me
+
+- LinkedIn: [Add your LinkedIn URL]
+- Upwork: [Add your Upwork URL]
+- Email: [Add your professional email]
+
+---
+
+Built with curiosity, creativity, and a passion for solving problems through technology.

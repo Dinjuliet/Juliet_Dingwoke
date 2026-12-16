@@ -1,4 +1,4 @@
-# Juliet_Obianuju_Dingwoke
+# JULIET OBIANUJU DINGWOKE
 
 Welcome to my personal portfolio!
 
